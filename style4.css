@@ -1,0 +1,215 @@
+/*
+Name: Harsh Kumar
+Roll No:2502901520150
+Date: 12/06/26
+*/
+
+/* BODY */
+
+body{
+
+    font-family: Arial, sans-serif;
+
+    font-size: 20px;
+
+    background-color: #f4f4f4;
+
+    color: #222222;
+
+}
+
+/* HEADER */
+
+header{
+
+    background-color: #0f172a;
+
+    color: white;
+
+    font-size: 26px;
+
+    font-family: Verdana, sans-serif;
+
+}
+
+/* MAIN HEADING */
+
+h1{
+
+    font-size: 50px;
+
+    color: white;
+
+    font-family: Georgia, serif;
+
+}
+
+/* HEADER PARAGRAPH */
+
+header p{
+
+    font-size: 22px;
+
+    color: #cbd5e1;
+
+}
+
+/* NAVIGATION */
+
+nav{
+
+    background-color: #1e293b;
+
+    font-size: 22px;
+
+    font-family: Arial, sans-serif;
+
+}
+
+/* NAV LINKS */
+
+nav a{
+
+    color: white;
+
+    font-size: 22px;
+
+    font-family: Verdana, sans-serif;
+
+}
+
+/* SECTION */
+
+section{
+
+    background-color: white;
+
+    font-size: 20px;
+
+    font-family: Arial, sans-serif;
+
+}
+
+/* SECTION HEADINGS */
+
+h2{
+
+    color: #0f172a;
+
+    font-size: 36px;
+
+    font-family: Georgia, serif;
+
+}
+
+/* FIELDSET */
+
+fieldset{
+
+    background-color: #e2e8f0;
+
+    font-size: 20px;
+
+}
+
+/* LEGEND */
+
+legend{
+
+    color: #0f172a;
+
+    font-size: 28px;
+
+    font-family: Verdana, sans-serif;
+
+}
+
+/* LABEL */
+
+label{
+
+    color: #1e293b;
+
+    font-size: 22px;
+
+    font-family: Arial, sans-serif;
+
+}
+
+/* ID SELECTOR */
+
+#name{
+
+    background-color: #ffffff;
+
+    color: #000000;
+
+    font-size: 20px;
+
+}
+
+/* INPUTS */
+
+input{
+
+    font-size: 18px;
+
+    font-family: Arial, sans-serif;
+
+    background-color: white;
+
+    color: #222222;
+
+}
+
+/* TEXTAREA */
+
+textarea{
+
+    font-size: 18px;
+
+    font-family: Arial, sans-serif;
+
+    background-color: white;
+
+    color: #222222;
+
+}
+
+/* BUTTON */
+
+button{
+
+    background-color: #0f172a;
+
+    color: white;
+
+    font-size: 22px;
+
+    font-family: Verdana, sans-serif;
+
+}
+
+/* PARAGRAPH */
+
+p{
+
+    font-size: 20px;
+
+    color: #333333;
+
+}
+
+/* FOOTER */
+
+footer{
+
+    background-color: #0f172a;
+
+    color: white;
+
+    font-size: 18px;
+
+    font-family: Verdana, sans-serif;
+
+}
